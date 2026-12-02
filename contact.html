@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Φολόη</title>
+<meta name="description" content="Φολόη – Καλλιέργειες Κανελλάκη Ι.Κ.Ε. Family farm producing olives, almonds, walnuts, chestnuts and cherries near Lalas, Peloponnese.">
+<link rel="canonical" href="https://foloi.gr/contact.html">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="bar">
+<a href="index.html"><img src="assets/logo.png" alt="Φολόη"></a>
+<nav aria-label="Main"><ul>
+<li><a href="index.html">Φολόη</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="contact.html" aria-current="page">Contact</a></li>
+<li><a href="isologismoi.html">Ισολογισμοί</a></li>
+</ul></nav></div></header>
+<main id="main">
+<section class="text">
+<p>Address:</p>
+<p>Epar.Od. Neohori-Lala, Lalas 270 66, Greece</p>
+<p>For inquiries, please email <a href="mailto:info@foloi.gr">info@foloi.gr</a> or call <a href="tel:+306976560015">+30 6976560015</a></p>
+<form id="f" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+<input type="hidden" name="subject" value="New message from foloi.gr">
+<input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input type="email" name="email" required autocomplete="email"></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label>
+<button type="submit">Send message</button>
+<p id="status" role="status"></p>
+</form></section>
+</main>
+<footer>© <span id="y">2026</span> Καλλιέργειες Κανελλάκη Ι.Κ.Ε.</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script src="js/content.js"></script><script>initForm()</script>
+</body>
+</html>
